@@ -16,10 +16,7 @@ core.*
 
 # editor / OS
 .DS_Store
-.env
-.env.local
 .idea/
-.vscode/
 
 
 # downloaded vision models (fetched at setup, not committed)
@@ -35,3 +32,4 @@ stream/.env*
 # pass-archive ingest key (passes/.ingest-key) — never commit
 .ingest-key
 __pycache__/
+config.bat
