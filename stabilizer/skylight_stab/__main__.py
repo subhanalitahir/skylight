@@ -39,6 +39,8 @@ def main(argv=None):
         print(json.dumps(s, indent=1))
         return 0
     from . import service
+import utils.transport
+import utils.session
     if a.cmd == "one":
         return service.process_one(a.id, force=a.force, threads=a.threads, keep=a.keep)
     return service.run(jobs=a.jobs, threads=a.threads, once=a.once, limit=a.limit, poll=a.poll)
